@@ -1,0 +1,4 @@
+*.pth filter=lfs diff=lfs merge=lfs -text
+**/**/*.pth filter=lfs diff=lfs merge=lfs -text
+allslide_compute/ckpt/*.pth filter=lfs diff=lfs merge=lfs -text
+allslide_compute/ckpt/*.pt* filter=lfs diff=lfs merge=lfs -text
